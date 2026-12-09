@@ -6,7 +6,7 @@ import {
   useQueryClient,
   useSuspenseQuery,
 } from "@tanstack/react-query";
-import { useCallback, useMemo, useState } from "react";
+import { startTransition, useCallback, useMemo, useState } from "react";
 
 import type { ShowsWidgetInput, ShowsWidgetState } from "./types";
 
@@ -111,7 +111,12 @@ export function ShowsWidget({ limit, order }: ShowsWidgetInput) {
 
       notifications.success({ message: msg({ message: "Show deleted" }) });
     },
-    [showsDeleteMutation.mutateAsync, notifications],
+    [
+      showsDeleteMutation.mutateAsync,
+      notifications.error,
+      notifications.success,
+      notifications.warning,
+    ],
   );
 
   const handleDisplayEdit = useCallback(
@@ -146,14 +151,18 @@ export function ShowsWidget({ limit, order }: ShowsWidgetInput) {
           }),
         );
 
-      setPage(newPage);
+      startTransition(() => {
+        setPage(newPage);
+      });
     },
     [limit, maxPage, showsListInput, queryClient],
   );
 
   const handleDisplayQueryChange = useCallback((query: string) => {
-    setQuery(query || undefined);
-    setPage(1);
+    startTransition(() => {
+      setQuery(query || undefined);
+      setPage(1);
+    });
   }, []);
 
   const handleDisplayCreate = useCallback(() => {
@@ -314,6 +323,7 @@ export function ShowsWidget({ limit, order }: ShowsWidgetInput) {
     case "display":
       return (
         <DisplayShowsWidget
+          count={showsListQuery.data.count}
           limit={limit}
           onCreate={handleDisplayCreate}
           onDelete={handleDisplayDelete}
@@ -323,7 +333,6 @@ export function ShowsWidget({ limit, order }: ShowsWidgetInput) {
           page={page}
           query={query}
           shows={showsListQuery.data.shows}
-          total={showsListQuery.data.count}
         />
       );
     case "edit":

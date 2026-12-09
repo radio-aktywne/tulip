@@ -1,8 +1,8 @@
 "use client";
 
 import { msg } from "@lingui/core/macro";
-import { ActionIcon, Group } from "@mantine/core";
-import { MdCallSplit, MdEventRepeat } from "react-icons/md";
+import { Button } from "@mantine/core";
+import { TbArrowsSplit, TbRepeat } from "react-icons/tb";
 
 import type { InstanceControlsInput } from "./types";
 
@@ -13,27 +13,25 @@ export function InstanceControls({ event, start }: InstanceControlsInput) {
   const { localization } = useLocalization();
 
   return (
-    <Group>
-      <ActionIcon
+    <>
+      <Button
         actions={[{ type: "pop" }]}
-        color="dark.1"
         component={HistoryLink}
         href={`/events/${event}/split?at=${encodeURIComponent(start)}`}
-        title={localization.localize(msg({ message: "Split event" }))}
-        variant="subtle"
+        leftSection={<TbArrowsSplit />}
+        variant="outline"
       >
-        <MdCallSplit />
-      </ActionIcon>
-      <ActionIcon
+        {localization.localize(msg({ message: "Split event" }))}
+      </Button>
+      <Button
         actions={[{ type: "pop" }]}
-        color="dark.1"
         component={HistoryLink}
         href={`/events/${event}`}
-        title={localization.localize(msg({ message: "Edit event" }))}
-        variant="subtle"
+        leftSection={<TbRepeat />}
+        variant="outline"
       >
-        <MdEventRepeat />
-      </ActionIcon>
-    </Group>
+        {localization.localize(msg({ message: "Edit event" }))}
+      </Button>
+    </>
   );
 }

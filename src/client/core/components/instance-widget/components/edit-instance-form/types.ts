@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { HasRequiredKeys, SetNonNullableDeep } from "type-fest";
 import type * as z from "zod";
 
@@ -23,7 +24,7 @@ export type EditInstanceFormInitialValues = UseFormInitialValues<
   z.output<EditInstanceFormInputSchema>
 >;
 
-export type EditInstanceFormDisabled = boolean;
+export type EditInstanceFormDeleting = boolean;
 
 export type EditInstanceFormInstance = SetNonNullableDeep<Instance, "event">;
 
@@ -62,13 +63,19 @@ export type EditInstanceFormOnSubmit = UseFormOnSubmit<
   z.output<EditInstanceFormOutputSchema>
 >;
 
+export type EditInstanceFormActions = ReactNode;
+
+export type EditInstanceFormOnDelete = () => void;
+
 export type EditInstanceFormInput = (HasRequiredKeys<
   z.output<EditInstanceFormInputSchema>
 > extends true
   ? { initialValues: EditInstanceFormInitialValues }
   : { initialValues?: EditInstanceFormInitialValues }) & {
-  disabled?: EditInstanceFormDisabled;
+  actions?: EditInstanceFormActions;
+  deleting?: EditInstanceFormDeleting;
   instance: EditInstanceFormInstance;
+  onDelete?: EditInstanceFormOnDelete;
   onError?: EditInstanceFormOnError;
   onSubmit: EditInstanceFormOnSubmit;
 };

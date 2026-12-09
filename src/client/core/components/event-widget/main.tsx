@@ -1,7 +1,6 @@
 "use client";
 
 import { msg } from "@lingui/core/macro";
-import { Button, Stack } from "@mantine/core";
 import { useMutation, useSuspenseQuery } from "@tanstack/react-query";
 import { useCallback, useState } from "react";
 import { useDeepCompareMemo } from "use-deep-compare";
@@ -13,7 +12,6 @@ import { createUrl } from "../../../../common/generic/lib/create-url";
 import { getValidationIssue } from "../../../../common/orpc/lib/get-validation-issue";
 import { isOrpcDefinedError } from "../../../../common/orpc/lib/is-orpc-defined-error";
 import { useHistory } from "../../../../isomorphic/generic/hooks/use-history";
-import { useLocalization } from "../../../../isomorphic/localization/hooks/use-localization";
 import { useNotifications } from "../../../../isomorphic/notifications/hooks/use-notifications";
 import { useLocalizedRouter } from "../../../../isomorphic/routing/hooks/use-localized-router";
 import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
@@ -29,7 +27,6 @@ export function EventWidget({ id }: EventWidgetInput) {
   const { router } = useLocalizedRouter();
 
   const { history } = useHistory();
-  const { localization } = useLocalization();
   const { notifications } = useNotifications();
 
   const eventsGetQuery = useSuspenseQuery(
@@ -343,23 +340,13 @@ export function EventWidget({ id }: EventWidgetInput) {
   );
 
   return (
-    <Stack h="100%" w="100%">
-      <EditEventForm
-        disabled={deleting}
-        event={event}
-        initialValues={initialValues}
-        onError={handleError}
-        onSubmit={handleSave}
-      />
-      <Button
-        color="ra-red"
-        disabled={saving}
-        loading={deleting}
-        onClick={handleDelete}
-        style={{ flexShrink: 0 }}
-      >
-        {localization.localize(msg({ message: "Delete" }))}
-      </Button>
-    </Stack>
+    <EditEventForm
+      deleting={deleting}
+      event={event}
+      initialValues={initialValues}
+      onDelete={handleDelete}
+      onError={handleError}
+      onSubmit={handleSave}
+    />
   );
 }

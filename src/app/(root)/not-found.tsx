@@ -12,7 +12,7 @@ import { createMetadata } from "../../server/metadata/lib/create-metadata";
 import { RootNotFoundView } from "./not-found.view";
 
 async function getTitle({}: NotFoundMetadataUtilityInput = {}) {
-  return msg({ message: "Not Found • tulip" });
+  return msg({ message: "Not Found • Shows" });
 }
 
 export async function generateMetadata({}: NotFoundMetadataInput) {

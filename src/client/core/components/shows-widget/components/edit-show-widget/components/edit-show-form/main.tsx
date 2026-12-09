@@ -1,6 +1,6 @@
 import { msg } from "@lingui/core/macro";
-import { Button, TextInput } from "@mantine/core";
-import { isString } from "es-toolkit/predicate";
+import { Button, Group, Stack, TextInput } from "@mantine/core";
+import { Panel } from "@radio-aktywne/ui";
 
 import type { EditShowFormInput } from "./types";
 
@@ -10,6 +10,7 @@ import { Schemas } from "./schemas";
 
 export function EditShowForm({
   initialValues,
+  onCancel,
   onError,
   onSubmit,
 }: EditShowFormInput) {
@@ -24,39 +25,42 @@ export function EditShowForm({
   });
 
   return (
-    <form onSubmit={handleFormSubmit} style={{ display: "contents" }}>
-      <TextInput
-        errorProps={{
-          title: [form.getInputProps("title").error].find(isString),
-        }}
-        key={form.key("title")}
-        label={localization.localize(msg({ message: "Title" }))}
-        placeholder={localization.localize(
-          msg({ message: "Enter show title" }),
-        )}
-        required={true}
-        {...form.getInputProps("title")}
-      />
-      <TextInput
-        errorProps={{
-          title: [form.getInputProps("description").error].find(isString),
-        }}
-        key={form.key("description")}
-        label={localization.localize(msg({ message: "Description" }))}
-        placeholder={localization.localize(
-          msg({ message: "Enter show description" }),
-        )}
-        required={false}
-        {...form.getInputProps("description")}
-      />
-      <Button
-        loading={submitting}
-        mt="auto"
-        style={{ flexShrink: 0 }}
-        type="submit"
-      >
-        {localization.localize(msg({ message: "Save" }))}
-      </Button>
-    </form>
+    <Panel
+      color="ra-red"
+      component="form"
+      footer={
+        <Group justify="flex-end">
+          <Button disabled={submitting} onClick={onCancel} variant="outline">
+            {localization.localize(msg({ message: "Cancel" }))}
+          </Button>
+          <Button loading={submitting} type="submit">
+            {localization.localize(msg({ message: "Save" }))}
+          </Button>
+        </Group>
+      }
+      onSubmit={handleFormSubmit}
+      title={localization.localize(msg({ message: "Edit show" }))}
+    >
+      <Stack p="md">
+        <TextInput
+          key={form.key("title")}
+          label={localization.localize(msg({ message: "Title" }))}
+          placeholder={localization.localize(
+            msg({ message: "Enter show title" }),
+          )}
+          required={true}
+          {...form.getInputProps("title")}
+        />
+        <TextInput
+          key={form.key("description")}
+          label={localization.localize(msg({ message: "Description" }))}
+          placeholder={localization.localize(
+            msg({ message: "Enter show description" }),
+          )}
+          required={false}
+          {...form.getInputProps("description")}
+        />
+      </Stack>
+    </Panel>
   );
 }

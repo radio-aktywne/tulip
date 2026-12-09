@@ -1,6 +1,6 @@
 export { EditInstanceForm } from "./main";
 export type {
-  EditInstanceFormDisabled,
+  EditInstanceFormDeleting,
   EditInstanceFormErrorInput,
   EditInstanceFormErrors,
   EditInstanceFormInitialValues,

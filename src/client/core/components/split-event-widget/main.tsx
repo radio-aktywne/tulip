@@ -1,7 +1,6 @@
 "use client";
 
 import { msg } from "@lingui/core/macro";
-import { Stack } from "@mantine/core";
 import { useMutation, useSuspenseQuery } from "@tanstack/react-query";
 import { useCallback, useState } from "react";
 import { useDeepCompareMemo } from "use-deep-compare";
@@ -168,13 +167,11 @@ export function SplitEventWidget({ at, id }: SplitEventWidgetInput) {
   );
 
   return (
-    <Stack h="100%" w="100%">
-      <SplitEventForm
-        event={event}
-        initialValues={initialValues}
-        onError={handleError}
-        onSubmit={handleSave}
-      />
-    </Stack>
+    <SplitEventForm
+      event={event}
+      initialValues={initialValues}
+      onError={handleError}
+      onSubmit={handleSave}
+    />
   );
 }

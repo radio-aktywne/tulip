@@ -57,11 +57,14 @@ export type CreateShowFormOnSubmit = UseFormOnSubmit<
   z.output<CreateShowFormOutputSchema>
 >;
 
+export type CreateShowFormOnCancel = () => void;
+
 export type CreateShowFormInput = (HasRequiredKeys<
   z.output<CreateShowFormInputSchema>
 > extends true
   ? { initialValues: CreateShowFormInitialValues }
   : { initialValues?: CreateShowFormInitialValues }) & {
+  onCancel?: CreateShowFormOnCancel;
   onError?: CreateShowFormOnError;
   onSubmit: CreateShowFormOnSubmit;
 };

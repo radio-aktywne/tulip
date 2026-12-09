@@ -23,7 +23,7 @@ export type EditEventFormInitialValues = UseFormInitialValues<
   z.output<EditEventFormInputSchema>
 >;
 
-export type EditEventFormDisabled = boolean;
+export type EditEventFormDeleting = boolean;
 
 export type EditEventFormEvent = EventsModelsEvent;
 
@@ -62,13 +62,16 @@ export type EditEventFormOnSubmit = UseFormOnSubmit<
   z.output<EditEventFormOutputSchema>
 >;
 
+export type EditEventFormOnDelete = () => void;
+
 export type EditEventFormInput = (HasRequiredKeys<
   z.output<EditEventFormInputSchema>
 > extends true
   ? { initialValues: EditEventFormInitialValues }
   : { initialValues?: EditEventFormInitialValues }) & {
-  disabled?: EditEventFormDisabled;
+  deleting?: EditEventFormDeleting;
   event: EditEventFormEvent;
+  onDelete?: EditEventFormOnDelete;
   onError?: EditEventFormOnError;
   onSubmit: EditEventFormOnSubmit;
 };

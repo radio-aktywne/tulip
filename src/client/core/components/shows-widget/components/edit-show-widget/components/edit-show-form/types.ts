@@ -57,11 +57,14 @@ export type EditShowFormOnSubmit = UseFormOnSubmit<
   z.output<EditShowFormOutputSchema>
 >;
 
+export type EditShowFormOnCancel = () => void;
+
 export type EditShowFormInput = (HasRequiredKeys<
   z.output<EditShowFormInputSchema>
 > extends true
   ? { initialValues: EditShowFormInitialValues }
   : { initialValues?: EditShowFormInitialValues }) & {
+  onCancel?: EditShowFormOnCancel;
   onError?: EditShowFormOnError;
   onSubmit: EditShowFormOnSubmit;
 };

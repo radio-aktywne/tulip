@@ -1,6 +1,6 @@
 export { EditEventForm } from "./main";
 export type {
-  EditEventFormDisabled,
+  EditEventFormDeleting,
   EditEventFormErrorInput,
   EditEventFormErrors,
   EditEventFormEvent,

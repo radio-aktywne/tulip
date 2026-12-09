@@ -1,8 +1,14 @@
 import { msg } from "@lingui/core/macro";
-import { ActionIcon, Group, Text, UnstyledButton } from "@mantine/core";
-import { ListItem } from "@radio-aktywne/ui";
+import {
+  ActionIcon,
+  Group,
+  Table,
+  Text,
+  Tooltip,
+  useMantineTheme,
+} from "@mantine/core";
 import { useCallback, useState } from "react";
-import { MdDelete } from "react-icons/md";
+import { TbPencil, TbTrash } from "react-icons/tb";
 
 import type { ShowItemInput } from "./types";
 
@@ -12,6 +18,7 @@ export function ShowItem({ onDelete, onEdit, show }: ShowItemInput) {
   const [deleting, setDeleting] = useState(false);
 
   const { localization } = useLocalization();
+  const theme = useMantineTheme();
 
   const handleDelete = useCallback(async () => {
     if (deleting || !onDelete) return;
@@ -25,25 +32,35 @@ export function ShowItem({ onDelete, onEdit, show }: ShowItemInput) {
     }
   }, [deleting, onDelete]);
 
+  const editLabel = localization.localize(msg({ message: "Edit" }));
+  const deleteLabel = localization.localize(msg({ message: "Delete" }));
+
   return (
-    <ListItem>
-      <Group gap="xs">
-        <UnstyledButton onClick={onEdit}>
-          <Text fw="bold" size="xs">
-            {show.title}
-          </Text>
-        </UnstyledButton>
-      </Group>
-      <ActionIcon
-        bd="none"
-        color="ra-red"
-        disabled={deleting}
-        onClick={handleDelete}
-        size="auto"
-        title={localization.localize(msg({ message: "Delete" }))}
-      >
-        <MdDelete size="1em" />
-      </ActionIcon>
-    </ListItem>
+    <Table.Tr>
+      <Table.Td>
+        <Text fw="bold" inherit={true} lineClamp={1}>
+          {show.title}
+        </Text>
+      </Table.Td>
+      <Table.Td>
+        <Group gap={0} justify="flex-end" wrap="nowrap">
+          <Tooltip label={editLabel}>
+            <ActionIcon aria-label={editLabel} onClick={onEdit}>
+              <TbPencil />
+            </ActionIcon>
+          </Tooltip>
+          <Tooltip label={deleteLabel}>
+            <ActionIcon
+              aria-label={deleteLabel}
+              color={theme.other.colors.error}
+              disabled={deleting}
+              onClick={handleDelete}
+            >
+              <TbTrash />
+            </ActionIcon>
+          </Tooltip>
+        </Group>
+      </Table.Td>
+    </Table.Tr>
   );
 }

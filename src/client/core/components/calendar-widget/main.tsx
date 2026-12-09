@@ -3,10 +3,11 @@
 import type { SetNonNullableDeep, SetRequiredDeep } from "type-fest";
 
 import { msg } from "@lingui/core/macro";
-import { Box, Button, Stack } from "@mantine/core";
-import { Calendar } from "@radio-aktywne/ui";
+import { Button } from "@mantine/core";
+import { Calendar, PageHeader, Panel } from "@radio-aktywne/ui";
 import { useQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
+import { TbPlus } from "react-icons/tb";
 
 import type { CalendarWidgetInput } from "./types";
 
@@ -18,6 +19,7 @@ import { useNow } from "../../../generic/hooks/use-now";
 import { orpcClientSideQueryClient } from "../../../orpc/vars/clients";
 import { Controls } from "./components/controls";
 import { InstanceItem } from "./components/instance-item";
+import { Legend } from "./components/legend";
 
 export function CalendarWidget({ date }: CalendarWidgetInput) {
   const parsedDate = useMemo(
@@ -70,31 +72,43 @@ export function CalendarWidget({ date }: CalendarWidgetInput) {
   >;
 
   return (
-    <Stack align="center" h="100%" justify="space-between" w="100%">
-      <Controls date={localDate} />
-      <Box style={{ overflow: "auto" }} w="100%">
+    <>
+      <PageHeader
+        actions={
+          <>
+            <Controls date={localDate} />
+            <Button
+              color="ra-red"
+              component={LocalizedLink}
+              href="/events/new"
+              leftSection={<TbPlus />}
+            >
+              {localization.localize(msg({ message: "Create event" }))}
+            </Button>
+          </>
+        }
+        title={localization.localize(msg({ message: "Shows" }))}
+      />
+      <Panel
+        actions={<Legend />}
+        color="ra-red"
+        title={localization.localize(msg({ message: "Schedule" }))}
+      >
         {instancesList ? (
-          <Calendar current={localDate} now={now}>
+          <Calendar current={localDate} now={now} p="md">
             {instancesList.instances.map((instance) => (
               <InstanceItem
                 current={localDate}
                 instance={instance}
                 key={`${instance.event.id}-${instance.start}`}
+                now={now}
               />
             ))}
           </Calendar>
         ) : (
-          <LoadingWidget />
+          <LoadingWidget color="ra-red" />
         )}
-      </Box>
-      <Button
-        component={LocalizedLink}
-        fullWidth
-        href="/events/new"
-        style={{ flexShrink: 0 }}
-      >
-        {localization.localize(msg({ message: "Create" }))}
-      </Button>
-    </Stack>
+      </Panel>
+    </>
   );
 }

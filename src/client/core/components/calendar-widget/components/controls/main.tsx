@@ -1,6 +1,6 @@
 import { msg } from "@lingui/core/macro";
-import { ActionIcon, Group, Text, UnstyledButton } from "@mantine/core";
-import { MdKeyboardArrowLeft, MdKeyboardArrowRight } from "react-icons/md";
+import { ActionIcon, Button, Group, Text, Tooltip } from "@mantine/core";
+import { TbChevronLeft, TbChevronRight } from "react-icons/tb";
 
 import type { ControlsInput } from "./types";
 
@@ -13,39 +13,45 @@ export function Controls({ date }: ControlsInput) {
 
   const { localization } = useLocalization();
 
+  const previousLabel = localization.localize(
+    msg({ message: "Previous week" }),
+  );
+  const nextLabel = localization.localize(msg({ message: "Next week" }));
+
   return (
-    <Group justify="space-between" w="100%">
-      <ActionIcon
-        color="inherit"
-        component={LocalizedLink}
-        href={{
-          pathname: "/",
-          query: {
-            date: date.subtract(1, "week").format("YYYY-MM-DD"),
-          },
-        }}
-        title={localization.localize(msg({ message: "Previous week" }))}
-      >
-        <MdKeyboardArrowLeft size="2em" />
-      </ActionIcon>
-      <UnstyledButton component={LocalizedLink} href="/">
-        <Text fw="bold" size="sm">
-          {start.format("LL")} - {end.format("LL")}
+    <>
+      <Group gap="xs" wrap="nowrap">
+        <Tooltip label={previousLabel}>
+          <ActionIcon
+            aria-label={previousLabel}
+            component={LocalizedLink}
+            href={{
+              pathname: "/",
+              query: { date: date.subtract(1, "week").format("YYYY-MM-DD") },
+            }}
+          >
+            <TbChevronLeft />
+          </ActionIcon>
+        </Tooltip>
+        <Text fw="bold">
+          {start.format("l")} – {end.format("l")}
         </Text>
-      </UnstyledButton>
-      <ActionIcon
-        color="inherit"
-        component={LocalizedLink}
-        href={{
-          pathname: "/",
-          query: {
-            date: date.add(1, "week").format("YYYY-MM-DD"),
-          },
-        }}
-        title={localization.localize(msg({ message: "Next week" }))}
-      >
-        <MdKeyboardArrowRight size="2em" />
-      </ActionIcon>
-    </Group>
+        <Tooltip label={nextLabel}>
+          <ActionIcon
+            aria-label={nextLabel}
+            component={LocalizedLink}
+            href={{
+              pathname: "/",
+              query: { date: date.add(1, "week").format("YYYY-MM-DD") },
+            }}
+          >
+            <TbChevronRight />
+          </ActionIcon>
+        </Tooltip>
+      </Group>
+      <Button component={LocalizedLink} href="/" variant="outline">
+        {localization.localize(msg({ message: "Today" }))}
+      </Button>
+    </>
   );
 }
