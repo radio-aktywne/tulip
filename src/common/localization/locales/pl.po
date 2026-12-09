@@ -14,32 +14,32 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. placeholder {0}: values.recurrence.interval ?? 1
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:209
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:212
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:223
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:210
 msgid "{0, plural, one {day} other {days}}"
 msgstr "{0, plural, one {dzień} other {dni}}"
 
 #. placeholder {0}: values.recurrence.interval ?? 1
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:231
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:234
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:245
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:232
 msgid "{0, plural, one {month} other {months}}"
 msgstr "{0, plural, one {miesiąc} few {miesiące} other {miesięcy}}"
 
 #. placeholder {0}: values.recurrence.termination?.times ?? 1
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:365
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:368
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:357
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:344
 msgid "{0, plural, one {time} other {times}}"
 msgstr "{0, plural, one {razie} other {razach}}"
 
 #. placeholder {0}: values.recurrence.interval ?? 1
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:220
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:223
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:234
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:221
 msgid "{0, plural, one {week} other {weeks}}"
 msgstr "{0, plural, one {tydzień} few {tygodnie} other {tygodni}}"
 
 #. placeholder {0}: values.recurrence.interval ?? 1
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:242
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:245
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:256
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:243
 msgid "{0, plural, one {year} other {years}}"
 msgstr "{0, plural, one {rok} few {lata} other {lat}}"
 
@@ -63,134 +63,152 @@ msgstr "/emisje/nowa"
 msgid "/instances/[event]/[start]"
 msgstr "/terminy/[event]/[start]"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:59
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:29
+msgid "Access denied"
+msgstr "Brak dostępu"
+
+#: src/isomorphic/identity/components/identity-widget/main.tsx:53
 msgid "Account"
 msgstr "Konto"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:444
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:447
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:432
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:419
 msgid "Add instance"
 msgstr "Dodaj termin transmisji"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:383
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:386
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:376
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:363
 msgid "Additional instances"
 msgstr "Dodatkowe terminy transmisji"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:283
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:286
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:292
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:279
 msgid "After"
 msgstr "Po"
 
-#: src/client/core/components/event-widget/main.tsx:227
-#: src/client/core/components/event-widget/main.tsx:276
-#: src/client/core/components/instance-widget/main.tsx:127
-#: src/client/core/components/instance-widget/main.tsx:179
-#: src/client/core/components/new-event-widget/main.tsx:198
+#: src/isomorphic/identity/components/identity-widget/main.tsx:56
+msgid "All apps"
+msgstr "Wszystkie aplikacje"
+
+#: src/client/core/components/event-widget/main.tsx:224
+#: src/client/core/components/event-widget/main.tsx:273
+#: src/client/core/components/instance-widget/main.tsx:125
+#: src/client/core/components/instance-widget/main.tsx:177
+#: src/client/core/components/new-event-widget/main.tsx:197
 #: src/client/core/components/shows-widget/main.tsx:107
-#: src/client/core/components/shows-widget/main.tsx:227
-#: src/client/core/components/shows-widget/main.tsx:293
-#: src/client/core/components/split-event-widget/main.tsx:133
-#: src/client/example/components/example-widget/main.tsx:50
+#: src/client/core/components/shows-widget/main.tsx:236
+#: src/client/core/components/shows-widget/main.tsx:302
+#: src/client/core/components/split-event-widget/main.tsx:132
+#: src/client/example/components/example-widget/main.tsx:51
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:24
+#: src/isomorphic/core/components/modal-error-widget/main.tsx:27
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:124
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:56
 msgid "Apply"
 msgstr "Zastosuj"
-
-#: src/isomorphic/identity/components/identity-widget/main.tsx:54
-msgid "Apps"
-msgstr "Aplikacje"
-
-#: src/client/core/components/shows-widget/components/create-show-widget/main.tsx:52
-#: src/client/core/components/shows-widget/components/edit-show-widget/main.tsx:59
-msgid "Back"
-msgstr "Cofnij"
 
 #: src/app/(root)/layout.tsx:39
 msgid "Broadcast shows app 🎭"
 msgstr "Broadcast shows app 🎭"
 
-#: src/client/core/components/event-widget/main.tsx:219
-#: src/client/core/components/instance-widget/main.tsx:119
-#: src/client/core/components/new-event-widget/main.tsx:190
-#: src/client/core/components/shows-widget/main.tsx:219
-#: src/client/core/components/shows-widget/main.tsx:285
-#: src/client/core/components/split-event-widget/main.tsx:125
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:34
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:34
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:80
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:64
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:83
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:48
+#: src/isomorphic/core/components/modal-error-widget/main.tsx:19
+#: src/isomorphic/core/components/modal-not-found-widget/main.tsx:19
+msgid "Close"
+msgstr "Zamknij"
+
+#: src/client/core/components/event-widget/main.tsx:216
+#: src/client/core/components/instance-widget/main.tsx:117
+#: src/client/core/components/new-event-widget/main.tsx:189
+#: src/client/core/components/shows-widget/main.tsx:228
+#: src/client/core/components/shows-widget/main.tsx:294
+#: src/client/core/components/split-event-widget/main.tsx:124
 msgid "Conflicting input"
 msgstr "Konfliktujące dane"
 
-#: src/client/core/components/calendar-widget/main.tsx:96
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:457
-#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:58
-#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:67
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:91
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:37
 msgid "Create"
 msgstr "Utwórz"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/new/page.view.tsx:30
+#: src/client/core/components/calendar-widget/main.tsx:86
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:96
 msgid "Create event"
 msgstr "Utwórz emisję"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/new/page.tsx:21
-msgid "Create event • tulip"
-msgstr "Utwórz emisję • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/events/new/page.tsx:21
+msgid "Create event • Shows"
+msgstr "Utwórz emisję • Audycje"
 
-#: src/client/core/components/shows-widget/components/create-show-widget/main.tsx:42
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:42
 msgid "Create show"
 msgstr "Utwórz audycję"
 
-#: src/client/core/components/event-widget/main.tsx:361
-#: src/client/core/components/instance-widget/main.tsx:228
-#: src/client/core/components/shows-widget/components/display-shows-widget/components/show-item/main.tsx:43
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:95
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:80
+#: src/client/core/components/shows-widget/components/display-shows-widget/components/show-item/main.tsx:36
 msgid "Delete"
 msgstr "Usuń"
 
-#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:45
-#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:45
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:56
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:56
 msgid "Description"
 msgstr "Opis"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/page.view.tsx:41
-#: src/client/core/components/instance-controls/main.tsx:32
+#: src/client/core/components/shows-widget/components/display-shows-widget/components/show-item/main.tsx:35
+msgid "Edit"
+msgstr "Edytuj"
+
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:103
+#: src/client/core/components/instance-controls/main.tsx:33
 msgid "Edit event"
 msgstr "Edytuj emisję"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/page.tsx:21
-msgid "Edit event • tulip"
-msgstr "Edytuj emisję • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/page.tsx:21
+msgid "Edit event • Shows"
+msgstr "Edytuj emisję • Audycje"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/instances/[event]/[start]/page.view.tsx:62
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:88
 msgid "Edit instance"
 msgstr "Edytuj termin transmisji"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/instances/[event]/[start]/page.tsx:21
-msgid "Edit instance • tulip"
-msgstr "Edytuj termin transmisji • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/page.tsx:21
+msgid "Edit instance • Shows"
+msgstr "Edytuj termin transmisji • Audycje"
 
-#: src/client/core/components/shows-widget/components/edit-show-widget/main.tsx:45
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:42
 msgid "Edit show"
 msgstr "Edytuj audycję"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:134
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:91
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:137
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:109
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:157
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:129
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:144
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:115
 msgid "End"
 msgstr "Czas zakończenia"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:268
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:271
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:277
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:264
 msgid "Ends"
 msgstr "Kończy się"
 
-#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:47
-#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:47
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:58
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:58
 msgid "Enter show description"
 msgstr "Wprowadź opis audycji"
 
-#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:35
-#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:35
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:49
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:49
 msgid "Enter show title"
 msgstr "Wprowadź tytuł audycji"
 
@@ -198,251 +216,287 @@ msgstr "Wprowadź tytuł audycji"
 msgid "Enter some value"
 msgstr "Wprowadź jakąś wartość"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:40
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:22
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:17
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:20
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:23
+#: src/isomorphic/core/components/modal-error-widget/main.tsx:23
+#: src/isomorphic/core/components/modal-not-found-widget/main.tsx:23
 msgid "Error"
 msgstr "Błąd"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/error.tsx:14
-#: src/app/(root)/(core)/(master)/(detail)/error.tsx:11
+#: src/app/(root)/(main)/(detail)/@modals/error.tsx:11
+#: src/app/(root)/(main)/(detail)/error.tsx:11
 #: src/app/(root)/error.tsx:11
-msgid "Error • tulip"
-msgstr "Błąd • tulip"
+msgid "Error • Shows"
+msgstr "Błąd • Audycje"
 
-#: src/client/core/components/event-widget/main.tsx:261
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:18
+msgid "Error 403"
+msgstr "Błąd 403"
+
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:19
+msgid "Error 404"
+msgstr "Błąd 404"
+
+#: src/client/core/components/event-widget/main.tsx:258
 msgid "Event already deleted"
 msgstr "Emisja jest już usunięta"
 
-#: src/client/core/components/new-event-widget/main.tsx:86
+#: src/client/core/components/new-event-widget/main.tsx:85
 msgid "Event created"
 msgstr "Utworzono emisję"
 
-#: src/client/core/components/event-widget/main.tsx:284
+#: src/client/core/components/event-widget/main.tsx:281
 msgid "Event deleted"
 msgstr "Usunięto emisję"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/not-found.view.tsx:12
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/not-found.view.tsx:11
 msgid "Event not found"
 msgstr "Nie znaleziono emisji"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/not-found.tsx:15
-msgid "Event not found • tulip"
-msgstr "Nie znaleziono emisji • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/not-found.tsx:15
+msgid "Event not found • Shows"
+msgstr "Nie znaleziono emisji • Audycje"
 
-#: src/client/core/components/split-event-widget/main.tsx:79
+#: src/client/core/components/split-event-widget/main.tsx:78
 msgid "Event split"
 msgstr "Podzielono emisję"
 
-#: src/client/core/components/event-widget/main.tsx:111
+#: src/client/core/components/event-widget/main.tsx:108
 msgid "Event updated"
 msgstr "Zaktualizowano emisję"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:450
+#: src/client/example/components/example-widget/main.tsx:71
+msgid "Example"
+msgstr "Przykład"
+
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:439
 msgid "Excluded instances"
 msgstr "Wykluczone terminy transmisji"
 
 #: src/app/(root)/forbidden.tsx:10
-msgid "Forbidden • tulip"
-msgstr "Brak dostępu • tulip"
+msgid "Forbidden • Shows"
+msgstr "Brak dostępu • Audycje"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:51
-msgid "Info"
-msgstr "Informacja"
+#: src/client/example/components/example-widget/main.tsx:73
+msgid "Form"
+msgstr "Formularz"
 
-#: src/client/core/components/instance-widget/main.tsx:164
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:35
+msgid "Home page"
+msgstr "Strona główna"
+
+#: src/client/core/components/instance-widget/main.tsx:162
 msgid "Instance already deleted"
 msgstr "Termin transmisji jest już usunięty"
 
-#: src/client/core/components/instance-widget/main.tsx:187
+#: src/client/core/components/instance-widget/main.tsx:185
 msgid "Instance deleted"
 msgstr "Usunięto termin transmisji"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/instances/[event]/[start]/not-found.view.tsx:12
+#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/not-found.view.tsx:11
 msgid "Instance not found"
 msgstr "Nie znaleziono terminu transmisji"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/instances/[event]/[start]/not-found.tsx:15
-msgid "Instance not found • tulip"
-msgstr "Nie znaleziono terminu transmisji • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/not-found.tsx:15
+msgid "Instance not found • Shows"
+msgstr "Nie znaleziono terminu transmisji • Audycje"
 
-#: src/client/core/components/instance-widget/main.tsx:90
+#: src/client/core/components/instance-widget/main.tsx:88
 msgid "Instance updated"
 msgstr "Zaktualizowano termin transmisji"
 
-#: src/client/core/components/event-widget/main.tsx:163
-#: src/client/core/components/event-widget/main.tsx:248
-#: src/client/core/components/instance-widget/main.tsx:105
-#: src/client/core/components/instance-widget/main.tsx:148
-#: src/client/core/components/new-event-widget/main.tsx:139
-#: src/client/core/components/new-event-widget/main.tsx:217
-#: src/client/core/components/shows-widget/components/create-show-widget/main.tsx:36
-#: src/client/core/components/shows-widget/components/edit-show-widget/main.tsx:39
-#: src/client/core/components/shows-widget/main.tsx:194
-#: src/client/core/components/shows-widget/main.tsx:269
-#: src/client/core/components/split-event-widget/main.tsx:103
-#: src/client/core/components/split-event-widget/main.tsx:154
-#: src/client/example/components/example-widget/main.tsx:39
-#: src/client/example/components/example-widget/main.tsx:60
+#: src/client/core/components/event-widget/main.tsx:160
+#: src/client/core/components/event-widget/main.tsx:245
+#: src/client/core/components/instance-widget/main.tsx:103
+#: src/client/core/components/instance-widget/main.tsx:146
+#: src/client/core/components/new-event-widget/main.tsx:138
+#: src/client/core/components/new-event-widget/main.tsx:216
+#: src/client/core/components/shows-widget/components/create-show-widget/main.tsx:33
+#: src/client/core/components/shows-widget/components/edit-show-widget/main.tsx:36
+#: src/client/core/components/shows-widget/main.tsx:203
+#: src/client/core/components/shows-widget/main.tsx:278
+#: src/client/core/components/split-event-widget/main.tsx:102
+#: src/client/core/components/split-event-widget/main.tsx:153
+#: src/client/example/components/example-widget/main.tsx:40
+#: src/client/example/components/example-widget/main.tsx:61
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:62
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:39
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:68
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:37
+#: src/client/core/components/calendar-widget/components/legend/main.tsx:23
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:49
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:38
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:46
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:25
 msgid "Live"
 msgstr "Na żywo"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:65
+#: src/isomorphic/identity/components/identity-widget/main.tsx:60
 msgid "Logout"
 msgstr "Wyloguj się"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:275
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:278
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:284
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:271
 msgid "Never"
 msgstr "Nigdy"
 
-#: src/client/core/components/calendar-widget/components/controls/main.tsx:45
+#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:44
+msgid "New"
+msgstr "Nowa"
+
+#: src/client/core/components/calendar-widget/components/controls/main.tsx:19
 msgid "Next week"
 msgstr "Następny tydzień"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:149
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:152
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:173
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:160
 msgid "No"
 msgstr "Nie"
 
-#: src/client/core/components/calendar-widget/components/instance-item/main.tsx:40
+#: src/client/core/components/calendar-widget/components/instance-item/main.tsx:51
 msgid "No show"
 msgstr "Bez audycji"
 
-#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:52
+#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:67
 msgid "No shows"
 msgstr "Brak audycji"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/not-found.tsx:15
-#: src/app/(root)/(core)/(master)/(detail)/not-found.tsx:15
-#: src/app/(root)/not-found.tsx:15
-msgid "Not Found • tulip"
-msgstr "Nie znaleziono • tulip"
+#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:63
+msgid "No shows match the search"
+msgstr "Żadna audycja nie pasuje do wyszukiwania"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:279
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:282
+#: src/app/(root)/(main)/(detail)/@modals/not-found.tsx:15
+#: src/app/(root)/(main)/(detail)/not-found.tsx:15
+#: src/app/(root)/not-found.tsx:15
+msgid "Not Found • Shows"
+msgstr "Nie znaleziono • Audycje"
+
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:288
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:275
 msgid "On"
 msgstr "O czasie"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/not-found.view.tsx:12
-#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:15
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:30
+#: src/isomorphic/core/components/modal-not-found-widget/main.tsx:30
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:66
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:43
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:72
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:41
+#: src/client/core/components/calendar-widget/components/legend/main.tsx:24
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:51
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:40
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:48
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:27
 msgid "Prerecorded"
 msgstr "Nagranie"
 
-#: src/client/core/components/calendar-widget/components/controls/main.tsx:27
+#: src/client/core/components/calendar-widget/components/controls/main.tsx:17
 msgid "Previous week"
 msgstr "Poprzedni tydzień"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:159
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:162
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:178
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:165
 msgid "Recurring"
 msgstr "Cykliczna"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:421
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:487
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:424
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:46
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:43
 msgid "Remove"
 msgstr "Usuń"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:188
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:191
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:207
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:194
 msgid "Repeat every"
 msgstr "Powtarzaj co"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:70
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:47
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:76
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:45
+#: src/client/core/components/calendar-widget/components/legend/main.tsx:25
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:55
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:44
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:52
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:31
 msgid "Replay"
 msgstr "Powtórka"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:32
+#: src/isomorphic/core/components/modal-error-widget/main.tsx:33
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:504
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:109
-#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:58
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:98
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:83
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:37
 msgid "Save"
 msgstr "Zapisz"
 
-#: src/client/core/components/shows-widget/components/display-shows-widget/components/controls/main.tsx:30
+#: src/client/core/components/calendar-widget/main.tsx:95
+msgid "Schedule"
+msgstr "Ramówka"
+
+#: src/client/core/components/shows-widget/components/display-shows-widget/components/search-filter/main.tsx:24
 msgid "Search shows"
 msgstr "Szukaj audycji"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:136
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:93
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:139
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:111
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:159
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:131
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:146
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:117
 msgid "Select end date and time"
 msgstr "Wybierz datę i godzinę zakończenia"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:294
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:297
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:299
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:286
 msgid "Select ending condition"
 msgstr "Wybierz warunek zakończenia"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:259
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:262
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:269
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:256
 msgid "Select frequency"
 msgstr "Wybierz częstotliwość"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:161
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:164
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:180
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:167
 msgid "Select if the event is recurring"
 msgstr "Wybierz, czy emisja jest cykliczna"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:339
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:342
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:338
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:325
 msgid "Select recurrence end date and time"
 msgstr "Wybierz datę i godzinę zakończenia"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:96
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:70
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:99
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:71
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:119
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:104
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:106
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:77
 msgid "Select show"
 msgstr "Wybierz audycję"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:122
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:398
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:466
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:82
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:125
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:401
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:97
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:149
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:387
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:451
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:121
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:136
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:374
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:107
 msgid "Select start date and time"
 msgstr "Wybierz datę i godzinę rozpoczęcia"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:110
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:113
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:85
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:139
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:126
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:97
 msgid "Select timezone"
 msgstr "Wybierz strefę czasową"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:79
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:53
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:85
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:54
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:127
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:112
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:114
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:85
 msgid "Select type"
 msgstr "Wybierz typ"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:95
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:69
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:98
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:70
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:118
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:103
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:105
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:76
 msgid "Show"
 msgstr "Audycja"
 
@@ -450,7 +504,7 @@ msgstr "Audycja"
 msgid "Show already deleted"
 msgstr "Audycja jest już usunięta"
 
-#: src/client/core/components/shows-widget/main.tsx:256
+#: src/client/core/components/shows-widget/main.tsx:265
 msgid "Show created"
 msgstr "Utworzono audycję"
 
@@ -458,36 +512,42 @@ msgstr "Utworzono audycję"
 msgid "Show deleted"
 msgstr "Usunięto audycję"
 
-#: src/client/core/components/shows-widget/main.tsx:210
+#: src/client/core/components/shows-widget/main.tsx:219
 msgid "Show no longer exists"
 msgstr "Audycja już nie istnieje"
 
-#: src/client/core/components/shows-widget/main.tsx:181
+#: src/client/core/components/shows-widget/main.tsx:190
 msgid "Show updated"
 msgstr "Zaktualizowano audycję"
 
-#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:41
+#: src/app/(root)/(main)/(detail)/@main/(home)/page.tsx:21
+#: src/app/(root)/layout.tsx:45
+#: src/client/core/components/calendar-widget/main.tsx:90
 msgid "Shows"
 msgstr "Audycje"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/error.view.tsx:12
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:16
+#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:55
+msgid "Shows · {count}"
+msgstr "Audycje · {count}"
+
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:27
+#: src/isomorphic/core/components/modal-error-widget/main.tsx:29
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/split/page.view.tsx:42
-#: src/client/core/components/instance-controls/main.tsx:22
+#: src/client/core/components/instance-controls/main.tsx:24
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:61
 msgid "Split event"
 msgstr "Podziel emisję"
 
-#: src/app/(root)/(core)/(master)/(detail)/@modals/events/[id]/split/page.tsx:21
-msgid "Split event • tulip"
-msgstr "Podziel emisję • tulip"
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/split/page.tsx:21
+msgid "Split event • Shows"
+msgstr "Podziel emisję • Audycje"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:120
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:80
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:123
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:95
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:147
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:119
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:134
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:105
 msgid "Start"
 msgstr "Czas rozpoczęcia"
 
@@ -495,47 +555,44 @@ msgstr "Czas rozpoczęcia"
 msgid "Submit"
 msgstr "Wyślij"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:62
-msgid "Success"
-msgstr "Sukces"
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:27
+#: src/isomorphic/core/components/modal-not-found-widget/main.tsx:27
+msgid "This page doesn't exist"
+msgstr "Ta strona nie istnieje"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:109
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:112
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:84
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:137
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:124
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:95
 msgid "Timezone"
 msgstr "Strefa czasowa"
 
-#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:33
-#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:33
+#: src/client/core/components/shows-widget/components/create-show-widget/components/create-show-form/main.tsx:47
+#: src/client/core/components/shows-widget/components/display-shows-widget/main.tsx:74
+#: src/client/core/components/shows-widget/components/edit-show-widget/components/edit-show-form/main.tsx:47
 msgid "Title"
 msgstr "Tytuł"
 
-#: src/app/(root)/(core)/(master)/(detail)/@main/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
-msgid "tulip"
-msgstr "tulip"
+#: src/client/core/components/calendar-widget/components/controls/main.tsx:53
+msgid "Today"
+msgstr "Dziś"
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:78
-#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:52
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:84
-#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:53
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:126
+#: src/client/core/components/instance-widget/components/edit-instance-form/main.tsx:111
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:113
+#: src/client/core/components/split-event-widget/components/split-event-form/main.tsx:84
 msgid "Type"
 msgstr "Typ"
-
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:73
-msgid "Warning"
-msgstr "Ostrzeżenie"
 
 #: src/server/orpc/vars/procedures/vars/example/vars/validate/main.ts:29
 msgid "Why did the chicken cross the road? To get to the other side."
 msgstr "Dlaczego kura przeszła przez ulicę? Żeby dostać się na drugą stronę."
 
-#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:145
-#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:148
+#: src/client/core/components/event-widget/components/edit-event-form/main.tsx:169
+#: src/client/core/components/new-event-widget/components/create-event-form/main.tsx:156
 msgid "Yes"
 msgstr "Tak"
 
-#: src/isomorphic/access/components/forbidden-widget/main.tsx:16
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:26
 msgid "You are not allowed to access this page"
 msgstr "Nie masz dostępu do tej strony"
 

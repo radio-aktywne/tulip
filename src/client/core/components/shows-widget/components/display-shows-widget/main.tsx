@@ -1,15 +1,17 @@
 import { msg } from "@lingui/core/macro";
-import { Button, Stack, Text, Title } from "@mantine/core";
-import { List } from "@radio-aktywne/ui";
+import { Button, EmptyState, Group, Pagination, Table } from "@mantine/core";
+import { Panel } from "@radio-aktywne/ui";
+import { TbPlus } from "react-icons/tb";
 import { useDeepCompareMemo } from "use-deep-compare";
 
 import type { DisplayShowsWidgetInput } from "./types";
 
 import { useLocalization } from "../../../../../../isomorphic/localization/hooks/use-localization";
-import { Controls } from "./components/controls";
+import { SearchFilter } from "./components/search-filter";
 import { ShowItem } from "./components/show-item";
 
 export function DisplayShowsWidget({
+  count,
   limit,
   onCreate,
   onDelete,
@@ -19,11 +21,11 @@ export function DisplayShowsWidget({
   page,
   query,
   shows,
-  total,
 }: DisplayShowsWidgetInput) {
   const { localization } = useLocalization();
 
   const showsIds = shows.map((show) => show.id);
+  const pages = Math.ceil(count / limit);
 
   const deleteHandlers = useDeepCompareMemo(
     () => showsIds.map((id) => async () => await onDelete?.(id)),
@@ -36,36 +38,56 @@ export function DisplayShowsWidget({
   );
 
   return (
-    <Stack h="100%" w="100%">
-      <Title ta="center">
-        {localization.localize(msg({ message: "Shows" }))}
-      </Title>
-      <Controls
-        onPageChange={onPageChange}
-        onQueryChange={onQueryChange}
-        page={page}
-        pages={Math.ceil(total / limit)}
-        query={query}
-      />
-      {total === 0 ? (
-        <Text py="sm" size="xs" ta="center">
-          {localization.localize(msg({ message: "No shows" }))}
-        </Text>
+    <Panel
+      actions={
+        <Button leftSection={<TbPlus />} onClick={onCreate} variant="outline">
+          {localization.localize(msg({ message: "New" }))}
+        </Button>
+      }
+      color="ra-red"
+      footer={
+        pages > 1 && (
+          <Group justify="center">
+            <Pagination onChange={onPageChange} total={pages} value={page} />
+          </Group>
+        )
+      }
+      title={localization.localize(msg({ message: `Shows · ${count}` }))}
+      tools={<SearchFilter onQueryChange={onQueryChange} query={query} />}
+    >
+      {count === 0 ? (
+        <EmptyState
+          description={
+            query
+              ? localization.localize(
+                  msg({ message: "No shows match the search" }),
+                )
+              : undefined
+          }
+          title={localization.localize(msg({ message: "No shows" }))}
+        />
       ) : (
-        <List style={{ overflowY: "auto" }}>
-          {shows.map((show, index) => (
-            <ShowItem
-              key={show.id}
-              onDelete={deleteHandlers[index]}
-              onEdit={editHandlers[index]}
-              show={show}
-            />
-          ))}
-        </List>
+        <Table>
+          <Table.Thead>
+            <Table.Tr>
+              <Table.Th>
+                {localization.localize(msg({ message: "Title" }))}
+              </Table.Th>
+              <Table.Th />
+            </Table.Tr>
+          </Table.Thead>
+          <Table.Tbody>
+            {shows.map((show, index) => (
+              <ShowItem
+                key={show.id}
+                onDelete={deleteHandlers[index]}
+                onEdit={editHandlers[index]}
+                show={show}
+              />
+            ))}
+          </Table.Tbody>
+        </Table>
       )}
-      <Button mt="auto" onClick={onCreate} style={{ flexShrink: 0 }}>
-        {localization.localize(msg({ message: "Create" }))}
-      </Button>
-    </Stack>
+    </Panel>
   );
 }

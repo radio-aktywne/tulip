@@ -1,6 +1,7 @@
 import type { ShowsModelsShow } from "../../../../../../common/apis/beaver/types";
 
 export type DisplayShowsWidgetInput = {
+  count: number;
   limit: number;
   onCreate?: () => void;
   onDelete?: (id: string) => Promise<unknown>;
@@ -10,5 +11,4 @@ export type DisplayShowsWidgetInput = {
   page: number;
   query?: string;
   shows: Omit<ShowsModelsShow, "events">[];
-  total: number;
 };

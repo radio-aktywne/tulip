@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • tulip";
+  return "Error • Shows";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

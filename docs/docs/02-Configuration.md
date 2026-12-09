@@ -46,6 +46,10 @@ You can configure the app at runtime using various environment variables:
 - `TULIP__IDENTITY__USERS__DEBUG__TRAITS__PICTURES__PROFILE__URL` -
   profile picture URL of the debug user
   (default: ``)
+- `TULIP__LOCALIZATION__LOCALES__DEFAULT` -
+  locale to use when neither the user's preferred locale
+  nor the locales accepted by the client are supported
+  (default: `pl`)
 - `TULIP__SERVER__HOST` -
   host to run the server on
   (default: `0.0.0.0`)

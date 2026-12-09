@@ -1,7 +1,6 @@
 "use client";
 
 import { msg } from "@lingui/core/macro";
-import { Stack } from "@mantine/core";
 import { useMutation } from "@tanstack/react-query";
 import { useCallback, useMemo, useState } from "react";
 
@@ -228,12 +227,10 @@ export function NewEventWidget({}: NewEventWidgetInput) {
   );
 
   return (
-    <Stack h="100%" w="100%">
-      <CreateEventForm
-        initialValues={initialValues}
-        onError={handleError}
-        onSubmit={handleCreate}
-      />
-    </Stack>
+    <CreateEventForm
+      initialValues={initialValues}
+      onError={handleError}
+      onSubmit={handleCreate}
+    />
   );
 }
