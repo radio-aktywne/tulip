@@ -8,7 +8,6 @@ import type {
 } from "../../../../../types";
 import type { Keys } from "./types";
 
-import { Metadata } from "../../../../../../isomorphic/metadata/components/metadata";
 import { Authenticated } from "../../../../../../server/access/components/authenticated";
 import { createMetadata } from "../../../../../../server/metadata/lib/create-metadata";
 import { MainHomePageView } from "./page.view";
@@ -40,7 +39,6 @@ export default async function MainHomePage({
 
   return (
     <Authenticated>
-      <Metadata title={await getTitle({ queryParameters: queryParameters })} />
       <MainHomePageView queryParameters={queryParameters} />
     </Authenticated>
   );

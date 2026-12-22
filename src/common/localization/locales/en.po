@@ -109,7 +109,7 @@ msgstr "An unexpected error occurred"
 msgid "Apply"
 msgstr "Apply"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast shows app 🎭"
 msgstr "Broadcast shows app 🎭"
 
@@ -146,7 +146,7 @@ msgstr "Create"
 msgid "Create event"
 msgstr "Create event"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/new/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/new/page.tsx:20
 msgid "Create event • Shows"
 msgstr "Create event • Shows"
 
@@ -174,7 +174,7 @@ msgstr "Edit"
 msgid "Edit event"
 msgstr "Edit event"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/[id]/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/page.tsx:20
 msgid "Edit event • Shows"
 msgstr "Edit event • Shows"
 
@@ -182,7 +182,7 @@ msgstr "Edit event • Shows"
 msgid "Edit instance"
 msgstr "Edit instance"
 
-#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/page.tsx:20
 msgid "Edit instance • Shows"
 msgstr "Edit instance • Shows"
 
@@ -520,8 +520,8 @@ msgstr "Show no longer exists"
 msgid "Show updated"
 msgstr "Show updated"
 
-#: src/app/(root)/(main)/(detail)/@main/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
+#: src/app/(root)/(main)/(detail)/@main/(home)/page.tsx:20
+#: src/app/(root)/layout.tsx:44
 #: src/client/core/components/calendar-widget/main.tsx:90
 msgid "Shows"
 msgstr "Shows"
@@ -540,7 +540,7 @@ msgstr "Something went wrong"
 msgid "Split event"
 msgstr "Split event"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/[id]/split/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/split/page.tsx:20
 msgid "Split event • Shows"
 msgstr "Split event • Shows"
 

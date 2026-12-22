@@ -8,7 +8,6 @@ import type {
 } from "../../../../../../../types";
 import type { Keys } from "./types";
 
-import { Metadata } from "../../../../../../../../isomorphic/metadata/components/metadata";
 import { Authenticated } from "../../../../../../../../server/access/components/authenticated";
 import { createMetadata } from "../../../../../../../../server/metadata/lib/create-metadata";
 import { ModalsEventsIdSplitPageView } from "./page.view";
@@ -47,12 +46,6 @@ export default async function ModalsEventsIdSplitPage({
 
   return (
     <Authenticated>
-      <Metadata
-        title={await getTitle({
-          pathParameters: pathParameters,
-          queryParameters: queryParameters,
-        })}
-      />
       <ModalsEventsIdSplitPageView
         pathParameters={pathParameters}
         queryParameters={queryParameters}
