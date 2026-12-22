@@ -109,7 +109,7 @@ msgstr "Wystąpił nieoczekiwany błąd"
 msgid "Apply"
 msgstr "Zastosuj"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast shows app 🎭"
 msgstr "Broadcast shows app 🎭"
 
@@ -146,7 +146,7 @@ msgstr "Utwórz"
 msgid "Create event"
 msgstr "Utwórz emisję"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/new/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/new/page.tsx:20
 msgid "Create event • Shows"
 msgstr "Utwórz emisję • Audycje"
 
@@ -174,7 +174,7 @@ msgstr "Edytuj"
 msgid "Edit event"
 msgstr "Edytuj emisję"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/[id]/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/page.tsx:20
 msgid "Edit event • Shows"
 msgstr "Edytuj emisję • Audycje"
 
@@ -182,7 +182,7 @@ msgstr "Edytuj emisję • Audycje"
 msgid "Edit instance"
 msgstr "Edytuj termin transmisji"
 
-#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/instances/[event]/[start]/page.tsx:20
 msgid "Edit instance • Shows"
 msgstr "Edytuj termin transmisji • Audycje"
 
@@ -520,8 +520,8 @@ msgstr "Audycja już nie istnieje"
 msgid "Show updated"
 msgstr "Zaktualizowano audycję"
 
-#: src/app/(root)/(main)/(detail)/@main/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
+#: src/app/(root)/(main)/(detail)/@main/(home)/page.tsx:20
+#: src/app/(root)/layout.tsx:44
 #: src/client/core/components/calendar-widget/main.tsx:90
 msgid "Shows"
 msgstr "Audycje"
@@ -540,7 +540,7 @@ msgstr "Coś poszło nie tak"
 msgid "Split event"
 msgstr "Podziel emisję"
 
-#: src/app/(root)/(main)/(detail)/@modals/events/[id]/split/page.tsx:21
+#: src/app/(root)/(main)/(detail)/@modals/events/[id]/split/page.tsx:20
 msgid "Split event • Shows"
 msgstr "Podziel emisję • Audycje"
 
